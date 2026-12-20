@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+Market-1501/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Build outputs
+build/
+dist/
+out/

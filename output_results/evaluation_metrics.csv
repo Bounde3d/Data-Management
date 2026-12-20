@@ -1,0 +1,2 @@
+eval_id,pipeline_mode,num_queries,num_gallery,rank1_accuracy,mAP,identity_leakage_rate,execution_time_sec,eval_timestamp
+1,Face_Blur_Gaussian,2782,13701,2.7318475916606757,0.9069835356749741,2.7318475916606757,572.9691753387451,2026-12-19 16:40:50
