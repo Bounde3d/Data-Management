@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-01_pseudonymize_etl.py - Data Ingestion, HMAC SHA-256 Pseudonymisation, & Relational Registry Setup
-MAC5043 Data Management and Privacy Engineering (MTPSA Case Study)
-Author: Ng Zhi Long (ID: 26111567) | Version Tag: v1.0-final
-"""
-
 import os
 import sqlite3
 import hashlib

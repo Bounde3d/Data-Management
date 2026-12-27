@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-05_verify_legal.py - Statutory Data Protection Compliance Automated Test Suite
-MAC5043 Data Management and Privacy Engineering (MTPSA Case Study)
-Author: Ng Zhi Long (ID: 26111567) | Version Tag: v1.0-final
-"""
-
 import argparse
 
 TEST_SUITE = [

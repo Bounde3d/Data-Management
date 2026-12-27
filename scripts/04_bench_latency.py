@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-04_bench_latency.py - Throughput, Latency, and Memory Profiling Benchmark
-MAC5043 Data Management and Privacy Engineering (MTPSA Case Study)
-Author: Ng Zhi Long (ID: 26111567) | Version Tag: v1.0-final
-"""
-
 import time
 import argparse
 import random

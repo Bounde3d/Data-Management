@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-02_anonymize_eval.py - Visual Anonymisation & Boundary B Registry Registration
-MAC5043 Data Management and Privacy Engineering (MTPSA Case Study)
-Author: Ng Zhi Long (ID: 26111567) | Version Tag: v1.0-final
-"""
-
 import os
 import sqlite3
 import argparse
