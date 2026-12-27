@@ -283,7 +283,7 @@ def main():
     df_meta = index_and_clean_dataset(DATASET_DIR, DB_PATH, CSV_REGISTRY_PATH)
     if df_meta.empty:
         print("[WARNING] Local Market-1501 folder is empty or dataset not unzipped yet.")
-        print("[HINT] Place the 'Market-1501-v15.09.15' extracted contents into './market1501/'.")
+        print("[HINT] Place the 'Market-1501' extracted contents into './market1501/'.")
         print("Running automated dry-run demonstration on synthetic test split...")
         df_meta = pd.DataFrame([
             {'filename': f'0001_c1s1_{idx:06d}_00.jpg', 'filepath': f'./market1501/query/0001_c1s1_{idx:06d}_00.jpg',
